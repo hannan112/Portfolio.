@@ -42,7 +42,6 @@ const SERVICES = [
 ];
 
 const INDUSTRIES = ['Healthcare','Finance','Education','Cybersecurity','Artificial Intelligence','Transportation','Logistics','Retail','Government','Sports Technology','Research','Telecommunications'];
-const BUILT_WITH = ['Next.js','TypeScript','Three.js','Framer Motion','TailwindCSS','GSAP'];
 
 const PALETTE_ITEMS = [
   {label:'Home',href:'#home',icon:'⌂',hint:'go'},
@@ -98,10 +97,6 @@ function renderProjects(){
         <h3>${esc(p.title)}</h3>
         <p class="desc">${esc(p.desc)}</p>
         <div class="project-stack">${p.stack.map(t => `<span class="tag">${esc(t)}</span>`).join('')}</div>
-        <div class="project-links">
-          <a href="https://github.com/hannan112" target="_blank" rel="noopener" class="source">‹/› Source</a>
-          <a href="https://github.com/hannan112" target="_blank" rel="noopener" class="demo">Live Demo ↗</a>
-        </div>
       </div>
     </div>
   `; }).join('');
@@ -156,9 +151,6 @@ function renderIndustries(){
   document.getElementById('industryRow').innerHTML = INDUSTRIES.map(i => `<span class="industry-chip">${esc(i)}</span>`).join('');
 }
 
-function renderBuiltWith(){
-  document.getElementById('builtRow').innerHTML = BUILT_WITH.map(b => `<span class="built-chip">${esc(b)}</span>`).join('');
-}
 
 /* ================= theme ================= */
 
@@ -583,7 +575,6 @@ document.addEventListener('DOMContentLoaded', () => {
   renderResearch();
   renderServices();
   renderIndustries();
-  renderBuiltWith();
 
   initBg();
   initHero();
