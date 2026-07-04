@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hannan Ali — Software Architect &amp; Systems Engineer</title>
+<meta name="description" content="Hannan Ali — Founder, Software Architect &amp; Systems Engineer. Distributed systems, cybersecurity, AI integration and high performance computing.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=2">
+</head>
+<body>
+
+<div class="bg-tint"></div>
+<canvas id="bgCanvas"></canvas>
+<div class="bg-grid"></div>
+<div id="lightEl"></div>
+<div id="cursorEl"></div>
+
+<!-- ===== BOOT / HERO ===== -->
+<section id="home">
+  <canvas id="heroCanvas"></canvas>
+
+  <div id="overlayEl">
+    <div class="boot-window">
+      <div class="boot-titlebar">
+        <span class="dot dot-red"></span>
+        <span class="dot dot-yellow"></span>
+        <span class="dot dot-green"></span>
+        <span class="label">hannan@systems — /boot</span>
+      </div>
+      <div id="termEl"></div>
+    </div>
+  </div>
+
+  <div class="hero-center">
+    <h1 id="nameEl">HANNAN&nbsp;ALI</h1>
+    <div id="subWrap">
+      <div class="role-line">
+        <span style="color:var(--accent);">&gt;&nbsp;</span><span id="roleEl"></span><span class="caret">▊</span>
+      </div>
+      <div class="hero-ctas">
+        <a href="#about" id="ctaEl" class="btn-primary">
+          Explore Portfolio
+          <span style="font-family:'JetBrains Mono',monospace; font-size:16px;">↓</span>
+        </a>
+        <a href="#contact" class="btn-secondary">Get in touch</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="scrollHint">scroll to explore ↓</div>
+</section>
+
+<!-- ===== NAV ===== -->
+<nav id="navEl">
+  <a href="#home" class="nav-brand">
+    <span class="pulse-dot"></span>
+    <span class="brand-text">HA<span style="color:var(--accent);">.</span>sys</span>
+  </a>
+  <div class="nav-links">
+    <a href="#about" class="nav-link">About</a>
+    <a href="#skills" class="nav-link">Skills</a>
+    <a href="#projects" class="nav-link">Projects</a>
+    <a href="#research" class="nav-link">Research</a>
+    <a href="#capabilities" class="nav-link">Capabilities</a>
+    <a href="#contact" class="nav-link">Contact</a>
+  </div>
+  <button id="themeToggle" class="icon-btn" title="Toggle theme">☀</button>
+  <button id="paletteBtn" data-hide-sm class="palette-btn">⌘K</button>
+  <div class="nav-clock">
+    <span id="timeEl">--:--:--</span>
+    <span class="tz">PKT · LAHORE</span>
+  </div>
+</nav>
+
+<!-- ===== COMMAND PALETTE ===== -->
+<div id="paletteOverlay">
+  <div class="palette-box" id="paletteBox">
+    <div class="palette-input-row">
+      <span class="chev">›</span>
+      <input id="paletteInput" placeholder="Jump to section or run a command…" autocomplete="off" />
+      <span class="esc-badge">ESC</span>
+    </div>
+    <div class="palette-results" id="paletteResults"></div>
+  </div>
+</div>
+
+<!-- ===== ABOUT ===== -->
+<section id="about">
+  <div class="section-wrap first">
+    <div data-reveal="up">
+      <div class="eyebrow">01 / IDENTITY</div>
+      <h2 class="section-title">Who's behind the terminal</h2>
+    </div>
+
+    <div data-r="about2">
+      <!-- avatar panel -->
+      <div data-reveal="left" class="avatar-panel">
+        <div class="shimmer"></div>
+        <div class="avatar-box">
+          <div class="grid-bg"></div>
+          <div class="scan"></div>
+          <span class="initials">HA</span>
+        </div>
+        <div class="avatar-meta">
+          <div class="row1">
+            <span class="name">Hannan Ali</span>
+            <span class="avail"><span class="dotpulse"></span>AVAILABLE</span>
+          </div>
+          <div class="role">Founder · Software Architect · Systems Engineer</div>
+          <div class="social-row">
+            <a href="https://github.com/hannan112" target="_blank" rel="noopener" class="social-link">GitHub</a>
+            <a href="https://www.linkedin.com/in/hannan-ali-344600248" target="_blank" rel="noopener" class="social-link">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- whoami terminal -->
+      <div data-reveal="right" class="whoami-term">
+        <div class="boot-titlebar">
+          <span class="dot dot-red"></span>
+          <span class="dot dot-yellow"></span>
+          <span class="dot dot-green"></span>
+          <span class="label">~/hannan · zsh</span>
+        </div>
+        <div class="whoami-body">
+          <div class="cmd"><span class="prompt">$</span> whoami --verbose</div>
+          <div class="whoami-row"><span class="k">name</span><span class="v">Hannan Ali</span></div>
+          <div class="whoami-row"><span class="k">role</span><span class="v">Founder · Software Architect</span></div>
+          <div class="whoami-row"><span class="k">focus</span><span class="v">Distributed Systems · Cybersecurity · Backend</span></div>
+          <div class="whoami-row"><span class="k">research</span><span class="v">High Performance Computing</span></div>
+          <div class="whoami-row"><span class="k">interests</span><span class="v">OS · Networking · ML · Low-level</span></div>
+          <div class="whoami-row"><span class="k">location</span><span class="v">Lahore, Pakistan</span></div>
+          <div class="cmd" style="margin-top:14px;"><span class="prompt">$</span> cat mission.txt</div>
+          <div class="mission">Engineering intelligent, scalable, high-performance software — from idea validation to production — so organizations can innovate, automate, and grow with confidence.</div>
+          <div style="margin-top:10px; color:var(--accent);">$ <span class="term-caret">▊</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- contribution grid + metrics -->
+    <div data-reveal="up" data-r="heat">
+      <div class="heat-card">
+        <div class="heat-head">
+          <span class="who">// commit activity</span>
+          <span class="handle">@hannan112</span>
+        </div>
+        <div id="heatEl"></div>
+        <div class="heat-legend">less
+          <span class="sw" style="background:rgba(var(--ac),0.12);"></span>
+          <span class="sw" style="background:rgba(var(--ac),0.35);"></span>
+          <span class="sw" style="background:rgba(var(--ac),0.6);"></span>
+          <span class="sw" style="background:rgba(var(--ac),0.95);box-shadow:0 0 6px rgba(var(--ac),0.6);"></span>more
+        </div>
+      </div>
+      <div data-r="metrics">
+        <div class="metric-card"><span class="v">18+</span><span class="k">Engineering services</span></div>
+        <div class="metric-card"><span class="v">12</span><span class="k">Industries served</span></div>
+        <div class="metric-card"><span class="v">6</span><span class="k">Production systems</span></div>
+        <div class="metric-card"><span class="v">24/7</span><span class="k">Ops availability</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SKILLS ===== -->
+<section id="skills">
+  <div class="section-wrap">
+    <div data-reveal="up">
+      <div class="eyebrow">02 / ARCHITECTURE</div>
+      <h2 class="section-title">The core matrix</h2>
+      <p class="section-sub">Each core is a domain of the stack. Hover a core to spin it up and inspect its instruction set.</p>
+    </div>
+
+    <div class="core-grid" id="coreGrid"></div>
+  </div>
+</section>
+
+<!-- ===== PROJECTS ===== -->
+<section id="projects">
+  <div class="section-wrap">
+    <div data-reveal="up">
+      <div class="eyebrow">03 / DEPLOYMENTS</div>
+      <h2 class="section-title">Systems in production</h2>
+    </div>
+
+    <div class="project-grid" id="projectGrid"></div>
+  </div>
+</section>
+
+<!-- ===== RESEARCH ===== -->
+<section id="research">
+  <div class="section-wrap">
+    <div data-reveal="up">
+      <div class="eyebrow">04 / R&amp;D LAB</div>
+      <h2 class="section-title">Research bench</h2>
+      <p class="section-sub">Open a folder to unpack the abstract and benchmark telemetry.</p>
+    </div>
+
+    <div class="research-grid" id="researchGrid"></div>
+  </div>
+</section>
+
+<!-- ===== CAPABILITIES ===== -->
+<section id="capabilities">
+  <div class="section-wrap">
+    <div data-reveal="up">
+      <div class="eyebrow">05 / OPERATIONS</div>
+      <h2 class="section-title">Capabilities online</h2>
+    </div>
+    <div class="service-grid" id="serviceGrid"></div>
+    <div data-reveal="up" class="industries-card">
+      <div class="label">// industries served</div>
+      <div class="industry-row" id="industryRow"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact">
+  <div class="contact-wrap">
+    <div data-reveal="up" class="contact-heading">
+      <div class="eyebrow">06 / UPLINK</div>
+      <h2 class="section-title">Open a channel</h2>
+    </div>
+
+    <div data-reveal="up" class="contact-terminal">
+      <div class="contact-titlebar">
+        <span class="dot dot-red"></span>
+        <span class="dot dot-yellow"></span>
+        <span class="dot dot-green"></span>
+        <span class="label">transmit — secure channel</span>
+      </div>
+      <div class="contact-body">
+        <div class="cmd"><span class="prompt">$</span> ./send_message.sh</div>
+
+        <div class="sent-view" id="sentView">
+          <div class="status">✓ SIGNAL TRANSMITTED</div>
+          <div class="detail">Packet routed to <span class="em">i.hannanalimiza@gmail.com</span><br/>Expect a response within 24h · connection closed.</div>
+          <button id="resetBtn" class="reset-btn">↺ new transmission</button>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <input type="hidden" name="access_key" value="8952dc9a-68d9-4023-8d3d-b39d2988db30">
+          <label class="field-label">
+            <span>name:</span>
+            <input id="nameInput" name="name" class="field-input" placeholder="your name" required />
+          </label>
+          <label class="field-label">
+            <span>email:</span>
+            <input id="emailInput" name="email" type="email" class="field-input" placeholder="you@domain.com" required />
+          </label>
+          <label class="field-label">
+            <span>message:</span>
+            <textarea id="msgInput" name="message" class="field-textarea" rows="4" placeholder="describe the mission…" required></textarea>
+          </label>
+          <button type="submit" id="transmitBtn" class="transmit-btn">
+            <span class="idle">▲ TRANSMIT</span>
+            <span class="sending">◈ TRANSMITTING…</span>
+          </button>
+        </form>
+
+        <div class="contact-meta">
+          <span><span class="ic">✉</span> i.hannanalimiza@gmail.com</span>
+          <span><span class="ic">◉</span> Lahore, Pakistan</span>
+          <span><span class="ic">⎇</span> github.com/hannan112</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="status-grid">
+        <div><div class="lbl">SYSTEM STATUS</div><div class="val on">● ONLINE</div></div>
+        <div><div class="lbl">NETWORK</div><div class="val on">● CONNECTED</div></div>
+        <div><div class="lbl">LOCATION</div><div class="val" style="color:var(--text-2);">Lahore, PK</div></div>
+      </div>
+      <div class="built-with">
+        <div class="lbl">// built with</div>
+        <div class="built-row" id="builtRow"></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="brand">HANNAN ALI<span class="accent-dot">.</span></span>
+      <span class="copy">© 2026 · engineered in the terminal · shutting down safely…</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
